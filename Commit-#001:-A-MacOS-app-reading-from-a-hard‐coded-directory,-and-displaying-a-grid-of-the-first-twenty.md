@@ -5,7 +5,9 @@ Beyond that, we just want to learn to read from a directory, and display Flutter
 More when we have that commit polished.
 
 ### First problem: MacOS file access "entitlements"
-When we first run our code, which tries to read the Pictures folder, we get:
+First, we create a directory "~/Pictures/lightbox" and populate it with some image files. 
+
+All set? Now we run our code, which tries to read the Pictures folder, and have a problem. The default XCode project created by CLJD `init` does not include any Mac OS entitlements:
 ```
 Performing hot reload...                                        
 flutter: :DPR> :got-dir!!!!!!!!! Directory: '/Users/kennethtilton/Pictures/lightbox'
